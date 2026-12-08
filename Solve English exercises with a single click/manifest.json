@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "MyEnglishLab AI Universal Solver V8.1",
+  "version": "8.1",
+  "description": "Tự động trích xuất DOM, nghe Audio, giải mọi dạng bài tập bằng Gemini AI (Hỗ trợ đổi API Key nhanh).",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "*://*.myenglishlab.pearson-intl.com/*",
+    "*://*.english.com/*",
+    "https://generativelanguage.googleapis.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.myenglishlab.pearson-intl.com/*",
+        "*://*.english.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ]
+}
