@@ -7,7 +7,7 @@
 - Có thể thay đổi Key API AI khi muốn 1 cách đơn giản
 
 ## 🛠️ Hướng dẫn cài đặt (Developer Mode)
-1. Tải mã nguồn về máy bằng cách nhấn **Code** -> **Download ZIP** (hoặc dùng `git clone`).
+1. Tải mã nguồn về máy bằng cách nhấn **Code** -> **Download ZIP**.
 2. Giải nén thư mục vừa tải.
 3. Mở trình duyệt (Chrome / Edge / Brave), truy cập `chrome://extensions/`.
 4. Bật công tắc **Developer mode** (Chế độ dành cho nhà phát triển) ở góc trên bên phải.
